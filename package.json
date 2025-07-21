@@ -13,12 +13,12 @@
 		"preview": "vitepress preview"
 	},
 	"devDependencies": {
-		"@iconify/json": "^2.2.271",
-		"@types/node": "^22.9.0",
-		"@unocss/reset": "^0.64.0",
-		"@vueuse/core": "^11.2.0",
-		"unocss": "^0.64.0",
-		"vitepress": "^1.5.0",
-		"vue": "^3.5.12"
+		"@iconify/json": "^2.2.360",
+		"@types/node": "^24.0.15",
+		"@unocss/reset": "^66.3.3",
+		"@vueuse/core": "^13.5.0",
+		"unocss": "^66.3.3",
+		"vitepress": "^1.6.3",
+		"vue": "^3.5.17"
 	}
 }
